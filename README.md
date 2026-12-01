@@ -4,7 +4,10 @@
 
 Watch the video demonstration of the Synthika Trust website.
 https://github.com/user-attachments/assets/177022d3-87ba-44a7-842f-c5c5dd66082a
-Open https://www.synthikatrust.org/.
+
+
+
+## Open https://www.synthikatrust.org/.
 
 ## Routes
 - `/` — homepage, 3D hero, program slider
