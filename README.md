@@ -1,9 +1,9 @@
 # Trust Home for Special Children — website starter
 
-Next.js App Router, React, Tailwind CSS v4, React Three Fiber, Drei, GSAP, lucide-react, and Swiper.
+
 
 Watch the video demonstration of the Synthika Trust website.
-<!-- Failed to upload "Screen Recording 2026-12-02 001035.mp4" -->
+https://github.com/user-attachments/assets/177022d3-87ba-44a7-842f-c5c5dd66082a
 Open https://www.synthikatrust.org/.
 
 ## Routes
