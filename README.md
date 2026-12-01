@@ -2,13 +2,8 @@
 
 Next.js App Router, React, Tailwind CSS v4, React Three Fiber, Drei, GSAP, lucide-react, and Swiper.
 
-## Run locally
-Requirements: Node.js 20.9 or newer.
-
-```bash
-npm install
-npm run dev
-```
+Watch the video demonstration of the Synthika Trust website.
+<!-- Failed to upload "Screen Recording 2026-12-02 001035.mp4" -->
 Open https://www.synthikatrust.org/.
 
 ## Routes
